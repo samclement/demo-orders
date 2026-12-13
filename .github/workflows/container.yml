@@ -15,6 +15,6 @@ permissions:
 
 jobs:
   app:
-    uses: samclement/swhurl-app-template-typescript/.github/workflows/app.yml@v0.2.26
+    uses: samclement/swhurl-app-template-typescript/.github/workflows/app.yml@v0.2.27
     with:
       checks-in-image: true

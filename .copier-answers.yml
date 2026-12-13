@@ -8,3 +8,5 @@ description: 'Demo: takes orders, keeps them in SQLite, describes its API and pu
     an event for each'
 frontend: none
 kind: web
+
+#copier updated
